@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home-Made Food Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🍲 Home-Made Food Order</h1>
+
+    <form id="orderForm">
+        <label>
+            Your Name:
+            <input type="text" id="name" required>
+        </label>
+
+        <label>
+            Select Dish:
+            <select id="dish">
+                <option value="Lasagna">Lasagna</option>
+                <option value="Chicken Soup">Chicken Soup</option>
+                <option value="Stuffed Peppers">Stuffed Peppers</option>
+                <option value="Pasta">Pasta</option>
+            </select>
+        </label>
+
+        <label>
+            Quantity:
+            <input type="number" id="quantity" min="1" value="1">
+        </label>
+
+        <button type="submit">Place Order</button>
+    </form>
+
+    <h2>📦 Orders</h2>
+    <ul id="ordersList"></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>
